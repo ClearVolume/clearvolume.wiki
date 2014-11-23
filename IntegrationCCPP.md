@@ -2,12 +2,12 @@
 
 
 Because unfortunately most hardware manufacturers only provide drivers for windows,
-most light-sheet microscopes are driven from windows based PC computers.
+most light-sheet microscopes are driven from windows based PC computers. C/C++ 
 The C/C++ binding is therefore currently only designed to be used in Windows operating system.
 
 The first step to use ClearVolume from C/C++ is to build the project using Gradle:
 
-### How to build and test the ClearVolume native library
+### How to build and test the ClearVolume native library:
 
 First make sure to satisfy all requirements listed in the main project page.
 this includes installing Java 8, VisualStudio, CUDA, and Gradle.
@@ -26,7 +26,7 @@ this includes installing Java 8, VisualStudio, CUDA, and Gradle.
     
 If everything went fine you should see a window poping up with some test volume rendered.
 
-### Library files overview
+### Library files overview:
 
 The native library consist of the following files:
 
@@ -39,7 +39,14 @@ The native library consist of the following files:
 
 Typically you only really need your own CPP code, cvlib.dll, and ClearVolume.jar.
 
-### Test program walk-through:
+### API concepts:
+
+The ClearVolume C/C++ API allows to create in-process renderers as well as remote servers for remote viewing. Created renderers and servers are identified by means of arbitrary integers that are provided by the API user at creation time. All functions require an id to so as to know to which renderer or server they apply. 
+
+### Test program:
+
+An example is worth hundreds of words. In the self-explanatory example below an in-process ClearVolume renderer together with a server for remote viewing are created. Then 500 stacks (volumes in ClearVolume parlance) are filled with synthetic data and are sent to both the in-process renderer and server. Functions defined in cvlib.h allow to set the current metadata used for the next volume sent. See the functions header cvlib.h for more advanced features such as channel filtering and time-shifting.
+
 
 ```
 #!CPP
@@ -116,3 +123,4 @@ Typically you only really need your own CPP code, cvlib.dll, and ClearVolume.jar
 	// closes the library
 	endcvlib();
 ```
+
