@@ -77,7 +77,8 @@ lClearVolumeRenderer.setVisible(true);
 VolumeManager lVolumeManager = lClearVolumeRenderer.createCompatibleVolumeManager(sMaxAvailableVolumes);
 
 // We create a renderer sink that wraps the renderer:
-ClearVolumeRendererSink lClearVolumeRendererSink = new ClearVolumeRendererSink(lClearVolumeRenderer, lVolumeManager, sMaxMillisecondsToWaitForCopy, TimeUnit.MILLISECONDS);
+ClearVolumeRendererSink lClearVolumeRendererSink 
+	= new ClearVolumeRendererSink(lClearVolumeRenderer, lVolumeManager, sMaxMillisecondsToWaitForCopy, TimeUnit.MILLISECONDS);
 
 // We create a time shifting sink that will first receive volumes:
 TimeShiftingSink lTimeShiftingSink = new TimeShiftingSink(sTimeShiftSoftHoryzon, sTimeShiftHardHoryzon);
@@ -87,14 +88,17 @@ TimeShiftingSinkJFrame lTimeShiftingSinkJFrame = new TimeShiftingSinkJFrame(lTim
 lTimeShiftingSinkJFrame.setVisible(true);
 	
 // In addtion to the time-shiting feature, we also want to select which channels (views or/and colors) we want to display. For this we need a ChannelFilterSink:
-ChannelFilterSink lChannelFilterSink = new ChannelFilterSink(lTimeShiftingSink.setRelaySink);
+ChannelFilterSink lChannelFilterSink 
+	= new ChannelFilterSink(lTimeShiftingSink.setRelaySink);
 
 // And a corresponding GUI element:
-ChannelFilterSinkJFrame lChannelFilterSinkJFrame = new ChannelFilterSinkJFrame(lChannelFilterSink);
+ChannelFilterSinkJFrame lChannelFilterSinkJFrame 
+	= new ChannelFilterSinkJFrame(lChannelFilterSink);
 lChannelFilterSinkJFrame.setVisible(true);
 
 // Finally we need an intermediate sink that enables asynchronous decoupling:
-AsynchronousVolumeSinkAdapter lAsynchronousVolumeSinkAdapter = new AsynchronousVolumeSinkAdapter(	lSinkAfterAsynchronousVolumeSinkAdapter, sMaxQueueLength,sMaxMillisecondsToWait,TimeUnit.MILLISECONDS);
+AsynchronousVolumeSinkAdapter lAsynchronousVolumeSinkAdapter 
+	= new AsynchronousVolumeSinkAdapter(lSinkAfterAsynchronousVolumeSinkAdapter, sMaxQueueLength, sMaxMillisecondsToWait, TimeUnit.MILLISECONDS);
 
 // Now we assemble the chain:
 
@@ -118,15 +122,17 @@ lAsynchronousVolumeSinkAdapter.start();
 
 //  send volumes:
 
-Volume<Character> lRequestedVolume = lVolumeManager.requestAndWaitForVolume(sMaxMillisecondsToWait,								TimeUnit.MILLISECONDS,								Character.class, // 16 bit unsigned data								1,												pWidthInVoxels,									pHeightInVoxels,								pDepthInVoxels);
+// The Volume class encapsulates data aand metadata, here (java char) 16 bit unsigned data:
+Volume<Character> lRequestedVolume =
+	lVolumeManager.requestAndWaitForVolume(sMaxMillisecondsToWait, TimeUnit.MILLISECONDS, Character.class, 1, pWidthInVoxels, pHeightInVoxels, pDepthInVoxels);
+// Note the dimensionns are (1, pWidthInVoxels, pHeightInVoxels, pDepthInVoxels) the first 1 means that the 'vector' length is 1, this is to provide futur support for volumes that have vector data for each voxel.
 
-// Here you can set the data and metadata of the volume by calling methods of the Volume class...
+// Now you can set the data and metadata of the volume by calling methods of the Volume class...
 
 // Now you pass teh volume:
 lVolumeSinkInterface.sendVolume(lRequestedVolume);
 
 // here you can loop and/or request and send more volumes...
-
 
 // Once we are done, we can stip the asynchronous processing:
 lAsynchronousVolumeSinkAdapter.stop();
