@@ -1,42 +1,23 @@
 # Welcome
 
-Welcome to your wiki! This is the default page we've installed for your convenience. Go ahead and edit it.
+Welcome to the ClearVolume wiki! 
 
-## Wiki features
+## How to integrate into your microscope software
 
-This wiki uses the [Markdown](http://daringfireball.net/projects/markdown/) syntax.
+Java integration guide can be found here: [[IntegrationJava]]
 
-The wiki itself is actually a git repository, which means you can clone it, edit it locally/offline, add images or any other file type, and push it back to us. It will be live immediately.
+or here: [IntegrationJava](IntegrationJava)
 
-Go ahead and try:
-
-```
-$ git clone https://royerloic@bitbucket.org/royerloic/clearvolume.git/wiki
-```
-
-Wiki pages are normal files, with the .md extension. You can edit them locally, as well as creating new ones.
-
-## Syntax highlighting
+## System architecture guide for developpers
 
 
-You can also highlight snippets of text (we use the excellent [Pygments][] library).
-
-[Pygments]: http://pygments.org/
 
 
-Here's an example of some Python code:
+* Integration onto LabView-based microscope control software
 
-```
-#!python
+* Integration onto C-based microscope control software
 
-def wiki_rocks(text):
-    formatter = lambda t: "funky"+t
-    return formatter(text)
-```
+the cvlib native library for windows is generated in the build folder: .build/cvlib/
+together with a test executable. Try it:
 
-
-You can check out the source of this page to see how that's done, and make sure to bookmark [the vast library of Pygment lexers][lexers], we accept the 'short name' or the 'mimetype' of anything in there.
-[lexers]: http://pygments.org/docs/lexers/
-
-
-Have fun!
+    ./build/cvlib/cvlib_test.exe
