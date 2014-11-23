@@ -42,6 +42,7 @@ Typically you only really need your own CPP code, cvlib.dll, and ClearVolume.jar
 ### Test program walk-through:
 
 ```
+#!CPP
 	// First we initialize the library and provide the location of the ClearVolume jar file.
 	// the JVM location is determined automatically using the JAVA_HOME env var.
 	int lReturnCode = begincvlib(".\\ClearVolume.jar");
