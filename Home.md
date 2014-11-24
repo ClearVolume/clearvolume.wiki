@@ -30,7 +30,11 @@ ClearVolume can easily be integrated into existing Java, C/C++, or LabVIEW based
  
 ## How to get the lastest code
 
-Checkout the project using GIT, or go to the [download page](https://bitbucket.org/clearvolume/clearvolume/downloads) and download the whole repository. 
+Checkout the project using Git
+
+    git clone git@bitbucket.org:clearvolume/clearvolume.git
+ 
+or go to the [download page](https://bitbucket.org/clearvolume/clearvolume/downloads) and download the whole repository. 
 
 This download will only provide you with the source code. To obtain usable binaries, you need to follow the instructions below or have a look at the other downloads provided (for C/C++ and LabVIEW users).
 
