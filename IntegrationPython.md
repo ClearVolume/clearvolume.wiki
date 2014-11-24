@@ -1,5 +1,6 @@
 #  Python integration
 
+This page describes how to serve data to the ClearVolume Viewer with the help of the Python package *pyclearvolume*.  
 
 ## Installing
 
