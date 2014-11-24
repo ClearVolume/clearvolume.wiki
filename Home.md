@@ -2,7 +2,7 @@
 
 ![ClearVolumeLogo512_crop.png](https://bitbucket.org/repo/GXoqjE/images/845422319-ClearVolumeLogo512_crop.png)
 
-ClearVolume is a real-time live 3D visualisation library designed for high-end volumetric microscopes such as SPIM and DLSM microscopes. With ClearVolume you can see live on your screen the stacks acquired by your microscope instead of waiting for offline post-processing to give view an intuitive and comprehensive view on your data. The biologists can immediately decide whether a sample is worth imaging. 
+ClearVolume is a real-time live 3D visualization library designed for high-end volumetric microscopes such as SPIM and DLSM microscopes. With ClearVolume you can see live on your screen the stacks acquired by your microscope instead of waiting for offline post-processing to give view an intuitive and comprehensive view on your data. The biologists can immediately decide whether a sample is worth imaging. 
 
 ClearVolume can easily be integrated into existing Java, C/C++, or LabVIEW based microscope software. Moreover, it has a dedicated interface to MicroManager/OpenSpim/OpenSpin control software. In addition, it offers the possibility of remote viewing of volume data
 
@@ -28,7 +28,7 @@ ClearVolume can easily be integrated into existing Java, C/C++, or LabVIEW based
  
  Note: LabVIEW users can regenerate the LabVIEW bindings from almost any LabVIEW 64bit version using the LabVIEW wizard for interfacing with native C/C++ libraries. Unfortunately 32 bit is out of the questions in the 21st century -  and makes little sense when handling volume data anyway...
  
-## How to get the lastest code
+## How to get the latest code
 
 Checkout the project using Git
 
@@ -73,12 +73,12 @@ You should see a volume rendering of a 3D Volume stream (changing 3D data).
 
 ## ClearVolume network client:
 
-The ClearVolume networ client allows you to connect to your ClearVolume enabled microscope software from anywhere in the planet where your internet connection is fast enough. Inthe worst case scenario it jst takes a bit of time to download the data... Since the rendering is happening on the client, once you have a stack/volume on your client computer you can rotate and zoom virtually all you want.
+The ClearVolume network client allows you to connect to your ClearVolume enabled microscope software from anywhere in the planet where your internet connection is fast enough. In the worst case scenario it just takes a bit of time to download the data... Since the rendering is happening on the client, once you have a stack/volume on your client computer you can rotate and zoom virtually all you want.
 The ClearVolume network client (ClearVolume.exe.jar) is also available for download [here](https://bitbucket.org/clearvolume/clearvolume/downloads)
 
-![Smaller icon](ClearVolumeClient.png "Title here")
+![Smaller icon](ClearVolumeClient.png "ClearVolume Client ")
 
-You need to provide a networ address, decide on a window size. Importantly you need to specify the  tyep of data: typically 16 bit and 1 color. If you provide the wong information the client will return an error. We will try to improve this in a futur version.
+You need to provide a network address, decide on a window size. Importantly you need to specify the  type of data: typically 16 bit and 1 color. If you provide the wrong information the client will return an error. We will try to improve this in a future version.
 If you want to use the time-shift and channel filter features just tick the mark. Note: remote time-shift only works with stacks received by the client.
 
 
@@ -107,7 +107,7 @@ Different integration guides can be found here:
 
 ## OpenSPIM and ClearVolume
 
-[OpenSPIM](http://openspim.org/) has democratized light-sheet microscopy and has made it possible for many labs around the world to build high-quality and cheap light-sheet microsopes. To support this effort we integrated ClearVolume into the OpenSPIM plugin for [μManager](http://www.micro-manager.org/). Go to this page [[IntegrationOpenSPIM]] for details on how this was done, the advantages and how to get the plugin and use it.
+[OpenSPIM](http://openspim.org/) has democratized light-sheet microscopy and has made it possible for many labs around the world to build high-quality and cheap light-sheet microscopes. To support this effort we integrated ClearVolume into the OpenSPIM plugin for [μManager](http://www.micro-manager.org/). Go to this page [[IntegrationOpenSPIM]] for details on how this was done, the advantages and how to get the plugin and use it.
 
 ## System Internals and Guide for Devs
 
