@@ -56,7 +56,7 @@ This will generate a jar executable here:
 
 Start the demo server (Linux or OSX):
 
-    ./build/executable/ClearVolume.exe.jar -demoserver > log.txt &
+    ./build/executable/ClearVolume.exe.jar --demo-server > log.txt &
 
 Start the network client (Linux or OSX):
 
