@@ -24,11 +24,11 @@ to test if everything worked just run from the command line
 
 which will serve some dummy data to the default port (9140 on localhost) ClearVolume is listening to.
 
-After that you can open the ClearVolume client 
+After that you can open the ClearVolume network client 
 
 > build/executable/ClearVolume.exe.jar
 
-and should see some colorful volumes popping up. 
+and should see - after connecting to localhost - some colorful volumes popping up. 
 
 
 ## Usage
