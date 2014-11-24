@@ -1,4 +1,4 @@
-# Welcome to ClearVolume's Wiki #
+# Welcome to the *ClearVolume* Wiki #
 
 ![ClearVolumeLogo512_crop.png](https://bitbucket.org/repo/GXoqjE/images/845422319-ClearVolumeLogo512_crop.png)
 
