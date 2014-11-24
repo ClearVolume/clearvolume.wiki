@@ -6,11 +6,11 @@
 
 Either via pip
 
-> pip install git+http://mweigert@bitbucket.org/mweigert/pyclearvolume
+> pip install git+http://bitbucket.org/clearvolume/pyclearvolume
 
 or classically
 
-> git clone http://mweigert@bitbucket.org/mweigert/pyclearvolume
+> git clone http://bitbucket.org/clearvolume/pyclearvolume
 
 > cd pyclearvolume
 
@@ -55,7 +55,7 @@ and send some data
 
 ###Example 
 
-Here is a more realistic example which sends a random colored box with random dimensions   every second: 
+Here is a more realistic example which sends a linearly filled random colored box with random dimensions every second: 
 
     ::python
 	import numpy as np
