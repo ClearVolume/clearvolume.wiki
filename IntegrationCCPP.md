@@ -1,11 +1,15 @@
 # C/C++ integration
 
 
-Because unfortunately most hardware manufacturers only provide drivers for windows,
-most light-sheet microscopes are driven from windows based PC computers. C/C++ 
+Because unfortunately most hardware manufacturers only provide drivers for windows, most light-sheet microscopes are driven from windows based PC computers. 
 The C/C++ binding is therefore currently only designed to be used in Windows operating system.
 
-The first step to use ClearVolume from C/C++ is to build the project using Gradle:
+
+### How to get the ClearVolume & C/C++ bindings (easy way)
+
+If you don't want to build ClearVolume and its C/C++ bindings yourself, you can use instead our ready-to-use binaries. Keep in mind that ClearVolume is actively developped and improved practically on a daily basis. So the latest features and bug fixes are unlikely to be available in the pre-built package on the [http://bitbucket.org/clearvolume/clearvolume/downloads](download page).
+
+If instead you feel more ambitious, you can build the project using Gradle:
 
 ### How to build and test the ClearVolume native library:
 
