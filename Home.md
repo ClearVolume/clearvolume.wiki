@@ -88,10 +88,11 @@ microscope control, and in particular light-sheet microscopes.
 ClearVolume comes with bindings with al major languages used for developing
 microscope control software: Python, Java, C/C++, LabVIEW.
 There are two types possibilities for integration:
+
 1.  Network    : ClearVolume receives data over the network via streaming
 2.  In-Process: ClearVolume lives in the same process and thus data can be transferred at maximal speed.
-It is possible to have both: in-process with ClearVolume server listening for incoming connections, this mode
-offers the possibility to monitor long-term time-lapses remotely.
+
+It is possible to have both: in-process with ClearVolume server listening for incoming connections, this mode offers the possibility to monitor long-term time-lapses remotely.
 
 Different integration guides can be found here:
 
