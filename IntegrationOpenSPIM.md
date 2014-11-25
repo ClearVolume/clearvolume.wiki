@@ -20,6 +20,12 @@
 
 ## Usage
 
+* when using the OpenSPIM acquisition plugin, simply select _ClearVolume live view_ beside the _Oh snap!_ button
+
+## Known issues
+
+* currently, there is a memory leak in the _asynchronous output_ function - this can be circumvented by simply deselecting _asynchronous output_
+
 ## Case studies
 
 See [[OpenSPIMDrosophilaTimelapse]]
