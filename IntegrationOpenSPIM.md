@@ -1,22 +1,31 @@
 # OpenSPIM integration
 
+## Installation from prepackaged plugin
 
-Usually, adding a heavyweight feature, like volume rendering is, to existing microscopy software proves to be rather difficult: Existing interfaces have to be adapted, data has to be synchronised in time to show the correct data in the rendering, the user interface has to be modified. But as ClearVolume takes a completely asynchronous approach, integrating it in the OpenSPIM MicroManager plugin was a matter of a day: architecturally, ClearVolume is designed as a drop-in module, meaning it handles all data, callbacks, etc. on its own, you only need to provide it with the volume data you need to render.
+## Installation from source
 
-In the OpenSPIM MicroManager plugin, Z stacks are acquired for each timepoint, possibly also from multiple angles. These can be easily delivered to ClearVolume as separate channels, enabling instantaneous inspection by the microscopist in 3D, thereby reducing the possibility of cut-off or otherwise malformed data greatly.
+### Using Maven
 
-# Leap Motion integration
+1. clone the source code of the plugin from [the BitBucket repository](https://bitbucket.org/clearvolume/openspim-clearvolume/).
+2. change to the `openspim-clearvolume` directory and run `mvn`
+3. copy the resulting` SPIMAcquisition-1.0.0-SNAPSHOT.jar` into your µManager plugin directory
 
-In lab settings where you might need to interact with your sample but cannot touch a mouse or keyboard - surgical settings come to mind - inspection of produced 3D data can prove difficult. To ameliorate this problem, we have added support for the Leap Motion controller to ClearVolume. The Leap Motion controller is a touchless controller which recognises your hand movements, recording speed, velocity, acceleration and other parameters and forwards them to your computer. This enables the user to interact with 3D data such as volume renderings easily and without touching any surfaces. 
+### Using IntelliJ
 
-In the current version of ClearVolume, we use the controller to enable the user to rotate the rendering. For the upcoming version, we also plan to allow the user to interact with ClearVolume through actual gestures, like swiping for browsing through different timepoints or views.
+1. clone the source code of the plugin from [the BitBucket repository](https://bitbucket.org/clearvolume/openspim-clearvolume/).
+2. open the IntelliJ project file from the `openspim-clearvolume` directory
+3. in IntelliJ, edit the 'Run in MM' Run/Debug Configuration and make sure that _Working directory_ points to your µManager installation directory (e.g.`/Applications/MicroManager-1.4` on OS X or `C:\Program Files\MicroManager 1.4\` on Windows)
+4. run in the 'Run in MM' configuration, µManager will open. You can run the ClearVolume-flavoured OpenSPIM plugin by clicking _Acquire SPIM image_ in the _Plugins_ menu.
 
-# Case Study: Drosophila timelapse
 
-In the design of time-lapse experiments, not only limited to Drosophila, it is of vital importance to check beforehand whether the embryo you are currently using is worthy of a time-lapse acquisition and whether your microscope is setup and calibrated correctly. ClearVolume helps the user in this regard by enabling an instant 3D view of the illumination PSF, e.g. by using fluorescent beads. In the inspection of the embryo, ClearVolume enables you to see the embryo in 3D directly after the acquisition of each Z stack. The user might then decide to proceed with the same embryo for a time-lapse or change it.
+## Usage
 
-SPIM time-lapse acquisitions also consume a considerable amount of hard drive space. The user therefore wants to know whether his multi-gigabyte time-lapse acquisition is worth storing. With its unique timeshifting features, ClearVolume assists the microscopist in this task as well: Instead of having to go through myriads of Z stacks plane-by-plane manually, with ClearVolume you can sift through all the acquired volumes after the acquisition is done and instantly decide whether the data is worth keeping.
+* when using the OpenSPIM acquisition plugin, simply select _ClearVolume live view_ beside the _Oh snap!_ button
 
-In our video 3, we show the setup of a time-lapse experiment with Drosophila in the OpenSPIM MicroManager plugin, and the subsequent timeshifting powered by ClearVolume after the acquisition has been finished.
+## Known issues
 
-ClearVolumes remote viewing capabilities also enable the user to monitor the acquisition process while not in front of the acquisition machine. All that is necessary is a standard network connection between both machines. To overdraw a little, the user could oversee his time-lapse experiment while attending a conference overseas.
+* currently, there is a memory leak in the _asynchronous output_ function - this can be circumvented by simply deselecting _asynchronous output_
+
+## Case studies
+
+See [[OpenSPIMDrosophilaTimelapse]]

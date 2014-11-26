@@ -6,55 +6,55 @@ ClearVolume is a real-time live 3D visualization library designed for high-end v
 
 ClearVolume can easily be integrated into existing Java, C/C++, Python, or LabVIEW based microscope software. Moreover, it has a dedicated interface to MicroManager/OpenSpim/OpenSpin control software. In addition, it offers the possibility of remote viewing of volume data
 
+----
+[TOC]
 
+----
 
-## Overall Prerequisites:
+## Prerequisites
 
- 1. Java JDK or JRE version 8 (1.8)  
- 2. Gradle 2.1 (get it [here](http://www.gradle.org/downloads))
+* Java JDK or JRE version 8 (1.8)  
+* Gradle 2.1 (get it [here](http://www.gradle.org/downloads))
+* Requirements for either the CUDA or OpenCL backend
 
-### Prerequisites for CUDA backend:
+### CUDA backend
 
- 1. NVidia graphics card
- 2. CUDA SDK 6.5 (get it [here](http://developer.nvidia.com/cuda-downloads))
- 3. On windows you need VisualStudio installed (get it [here](http://www.visualstudio.com/downloads/download-visual-studio-vs#d-express-windows-desktop))
+ * NVidia graphics card
+ * CUDA SDK 6.5 (get it [here](http://developer.nvidia.com/cuda-downloads))
+ * On windows you need VisualStudio installed (get it [here](http://www.visualstudio.com/downloads/download-visual-studio-vs#d-express-windows-desktop))
  If you use an 'express' version of VisualStudio, you need to copy and rename the file 'vcvarsx86_amd64.bat' located in folder 'Microsoft Visual Studio 12.0\VC\bin\x86_amd64'  to 'vcvars64.bat' that should be placed at the root of the VisualStudio folder e.g. 'C:\Program Files (x86)\Microsoft Visual Studio 12.0'. run gradle test an check for messages that suggest that that file could not be found.
 
-### Prerequisites for OpenCL backend:
+### OpenCL backend
 
- 1. OpenCL 1.2 capable graphics card with preferably at least 1G of GPU RAM.
+ * OpenCL 1.2 capable graphics card with preferably at least 1G of GPU RAM.
 
-####Prerequisites for LabVIEW bindings:
+###LabVIEW bindings
 
- 1. LabVIEW 2012 64 bit. 
+ * LabVIEW 2012 64 bit. 
  
  Note: LabVIEW users can regenerate the LabVIEW bindings from almost any LabVIEW 64bit version using the LabVIEW wizard for interfacing with native C/C++ libraries. Unfortunately 32 bit is out of the questions in the 21st century -  and makes little sense when handling volume data anyway...
  
-## How to get the latest code
+## Installing
 
-Checkout the project using Git
+1. Get the code by either checking out the project using Git
 
-    git clone git@bitbucket.org:clearvolume/clearvolume.git
- 
-or go to the [download page](https://bitbucket.org/clearvolume/clearvolume/downloads) and download the whole repository. 
+        git clone git@bitbucket.org:clearvolume/clearvolume.git
+         
+    or go to the [download page](https://bitbucket.org/clearvolume/clearvolume/downloads) and download the whole repository. 
 
-This download will only provide you with the source code. To obtain usable binaries, you need to follow the instructions below or have a look at the other downloads provided (for C/C++ and LabVIEW users).
+    This download will only provide you with the source code. To obtain usable binaries, you need to follow the instructions below  or have a look at the other downloads provided (for C/C++ and LabVIEW users).
 
-## How to build project with Gradle
+2. Go to the project folder root and run (that steps needs Gradle):
 
-* Get Gradle [here](http://www.gradle.org/)
+        ./build.sh
 
-* Go to the project folder root and run:
+    This will generate a jar executable here:
 
-     ./build.sh
+        ./build/executable/ClearVolume.exe.jar
 
-This will generate a jar executable here:
+     (It uses the magic Capsule plugin for Gradle for that)
 
-    ./build/executable/ClearVolume.exe.jar
-
-(It uses the magic Capsule plugin for Gradle for that)
-
-## Quick demo:
+## Quick demo
 
 Start the demo server (Linux or OSX):
 
@@ -71,9 +71,13 @@ In windows you might have to type instead:
 You can also simply double click on the ClearVolume.exe.jar file (OSX, Linux)    
 
 Connect to the server on localhost. Et Voila!
-You should see a volume rendering of a 3D Volume stream (changing 3D data).
 
-## ClearVolume network client:
+![ClearVolume Demo](Demo_Screenshot.png "Demo")
+
+You should see a volume rendering of a 3D Volume stream of changing 3D data (adjust the gamma value with the [Keyboard shortcuts](KeyShortcuts) if necessary). 
+
+
+## ClearVolume network client
 
 The ClearVolume network client allows you to connect to your ClearVolume enabled microscope software from anywhere in the planet where your internet connection is fast enough. In the worst case scenario it just takes a bit of time to download the data... Since the rendering is happening on the client, once you have a stack/volume on your client computer you can rotate and zoom virtually all you want.
 The ClearVolume network client (ClearVolume.exe.jar) is also available for download [here](https://bitbucket.org/clearvolume/clearvolume/downloads)
@@ -84,7 +88,7 @@ You need to provide a network address, decide on a window size. Importantly you 
 If you want to use the time-shift and channel filter features just tick the mark. Note: remote time-shift only works with stacks received by the client.
 
 
-## How do I integrate into my control software? ###
+## How do I integrate into my control software? 
 
 One of ClearVolume key feature is to make it easy and painless to integrate into
 different systems. For this purpose we have made sure that both the APIs are simple and
@@ -115,13 +119,13 @@ Different integration guides can be found here:
 
 ClearVolume is an open project and we welcome contributions, collaborations and integration with other projects. The entry-point for more advanced informations and guides is here: [[SystemInternals]]
 
-### Contribution guidelines ###
+### Contribution guidelines 
 
 * torture of animals with the exception of bugs is prohibited
 * exhibit openness of mind towards idiosyncratic ideas
 * be nice
 
-### Contributors ###
+### Contributors 
 
 * Loic Royer (royer -at- mpi-cbg -point- de)
 * Martin Weigert (mweigert -at- mpi-cbg -point- de)
