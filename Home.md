@@ -96,7 +96,7 @@ different systems. For this purpose we have made sure that both the APIs are sim
 elegant as well as to provide bindings for all languages that we know are used for 
 microscope control, and in particular light-sheet microscopes.
 
-ClearVolume comes with bindings with al major languages used for developing
+ClearVolume comes with bindings with all major languages used for developing
 microscope control software: Python, Java, C/C++, LabVIEW.
 There are two types possibilities for integration:
 
