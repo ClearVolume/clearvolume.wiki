@@ -72,7 +72,8 @@ You can also simply double click on the ClearVolume.exe.jar file (OSX, Linux)
 
 Connect to the server on localhost. Et Voila!
 
-![ClearVolume Demo](Demo_Screenshot.png "Demo")
+![Smaller icon](ClearVolumeClient.png "ClearVolume Client ")
+ ![ClearVolume Demo](Demo_Screenshot.png "Demo")
 
 You should see a volume rendering of a 3D Volume stream of changing 3D data (adjust the gamma value with the [Keyboard shortcuts](KeyShortcuts) if necessary). 
 
