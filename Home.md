@@ -89,7 +89,7 @@ You need to provide a network address, decide on a window size. Importantly you 
 If you want to use the time-shift and channel filter features just tick the mark. Note: remote time-shift only works with stacks received by the client.
 
 
-## How do I integrate into my control software? 
+## How do I integrate *ClearVolume* into my control software? 
 
 One of ClearVolume key feature is to make it easy and painless to integrate into
 different systems. For this purpose we have made sure that both the APIs are simple and
