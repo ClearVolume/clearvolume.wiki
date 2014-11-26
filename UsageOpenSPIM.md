@@ -1,6 +1,6 @@
 # ClearVolume & OpenSPIM usage
 
-[[TOC]]
+[TOC]
 
 ## Prerequisites
 
