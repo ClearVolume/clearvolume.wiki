@@ -3,10 +3,17 @@
 [TOC]
 
 ## Prerequisites
+* a computer, either with Windows or OS X
+* a CUDA-enabled nVidia graphics card _OR_ an OpenCL 1.1-capable graphics card with at least 1 GB of graphics memory
+* the latest nightly version (1.4.19) of MicroManager - see https://micro-manager.org/wiki/Micro-Manager_Nightly_Builds
+* an installation of Fiji (http://fiji.sc) in the same directory as MicroManager
+* the ClearVolume-flavoured OpenSPIM plugin, which [you can download here](https://bitbucket.org/clearvolume/openspim-clearvolume/downloads/openspim-clearvolume-SNAPSHOT.zip)
 
 ## Installation
 
 ### Installation from prepackaged plugin
+
+After you have installed MicroManager and Fiji into _the same directory_, unzip the file _openspim-clearvolume-SNAPSHOT.zip_ you have downloaded also in this file. You can verify that all the files are in the correct place if you can find a file named `SPIMAcquisition.jar` in `[MicroManagerInstallationDirectory]/mmplugins` and a file named `ClearVolume-1.0.jar` in `[MicroManagerInstallationDirectory]/jars`.
 
 ### Installation from source
 
