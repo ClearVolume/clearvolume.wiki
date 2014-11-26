@@ -1,16 +1,22 @@
-# OpenSPIM integration
+# ClearVolume & OpenSPIM usage
 
-## Installation from prepackaged plugin
+[[TOC]]
 
-## Installation from source
+## Prerequisites
 
-### Using Maven
+## Installation
+
+### Installation from prepackaged plugin
+
+### Installation from source
+
+#### Using Maven
 
 1. clone the source code of the plugin from [the BitBucket repository](https://bitbucket.org/clearvolume/openspim-clearvolume/).
 2. change to the `openspim-clearvolume` directory and run `mvn`
 3. copy the resulting` SPIMAcquisition-1.0.0-SNAPSHOT.jar` into your µManager plugin directory
 
-### Using IntelliJ
+#### Using IntelliJ
 
 1. clone the source code of the plugin from [the BitBucket repository](https://bitbucket.org/clearvolume/openspim-clearvolume/).
 2. open the IntelliJ project file from the `openspim-clearvolume` directory
