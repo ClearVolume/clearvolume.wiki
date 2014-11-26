@@ -15,7 +15,7 @@ ClearVolume can easily be integrated into existing Java, C/C++, Python, or LabVI
 
  1. Java JDK or JRE version 8 (1.8)  
  2. Gradle 2.1 (get it [here](http://www.gradle.org/downloads))
- 3. Requirements for either the CUDA or OpenCL backend.
+ 3. Requirements for either the CUDA or OpenCL backend
 
 ### CUDA backend
 
