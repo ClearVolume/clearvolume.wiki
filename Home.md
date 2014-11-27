@@ -2,7 +2,7 @@
 
 ![ClearVolume Logo](ClearVolumeLogo.png "Logo")
 
-ClearVolume is a real-time live 3D visualization library designed for high-end volumetric microscopes such as SPIM and DLSM microscopes. With ClearVolume you can see live on your screen the stacks acquired by your microscope instead of waiting for offline post-processing to give view an intuitive and comprehensive view on your data. The biologists can immediately decide whether a sample is worth imaging. 
+ClearVolume is a real-time live 3D visualization library designed for high-end volumetric microscopes such as SPIM and DLSM microscopes. With ClearVolume you can see live on your screen the stacks acquired by your microscope instead of waiting for offline post-processing to give you an intuitive and comprehensive view on your data. The biologists can immediately decide whether a sample is worth imaging. 
 
 ClearVolume can easily be integrated into existing Java, C/C++, Python, or LabVIEW based microscope software. Moreover, it has a dedicated interface to MicroManager/OpenSpim/OpenSpin control software. In addition, it offers the possibility of remote viewing of volume data
 
@@ -72,7 +72,7 @@ You can also simply double click on the ClearVolume.exe.jar file (OSX, Linux)
 
 Connect to the server on localhost. Et Voila!
 
-![Smaller icon](ClearVolumeClient.png "ClearVolume Client ")
+![Client](ClearVolumeClient_small.png "ClearVolume Client ")
  ![ClearVolume Demo](Demo_Screenshot.png "Demo")
 
 You should see a volume rendering of a 3D Volume stream of changing 3D data (adjust the gamma value with the [Keyboard shortcuts](KeyShortcuts) if necessary). 
@@ -89,14 +89,14 @@ You need to provide a network address, decide on a window size. Importantly you 
 If you want to use the time-shift and channel filter features just tick the mark. Note: remote time-shift only works with stacks received by the client.
 
 
-## How do I integrate into my control software? 
+## How do I integrate *ClearVolume* into my control software? 
 
 One of ClearVolume key feature is to make it easy and painless to integrate into
 different systems. For this purpose we have made sure that both the APIs are simple and
 elegant as well as to provide bindings for all languages that we know are used for 
 microscope control, and in particular light-sheet microscopes.
 
-ClearVolume comes with bindings with al major languages used for developing
+ClearVolume comes with bindings with all major languages used for developing
 microscope control software: Python, Java, C/C++, LabVIEW.
 There are two types possibilities for integration:
 
@@ -114,7 +114,7 @@ Different integration guides can be found here:
 
 ## OpenSPIM and ClearVolume
 
-[OpenSPIM](http://openspim.org/) has democratized light-sheet microscopy and has made it possible for many labs around the world to build high-quality and cheap light-sheet microscopes. To support this effort we integrated ClearVolume into the OpenSPIM plugin for [μManager](http://www.micro-manager.org/). Go to this page [[IntegrationOpenSPIM]] for details on how this was done, the advantages and how to get the plugin and use it.
+[OpenSPIM](http://openspim.org/) has democratized light-sheet microscopy and has made it possible for many labs around the world to build high-quality and cheap light-sheet microscopes. To support this effort we integrated ClearVolume into the OpenSPIM plugin for [μManager](http://www.micro-manager.org/). Go to this page [[UsageOpenSPIM]] for details on how you can use ClearVolume with OpenSPIM. If you are interested in how this integration was done, have a look at [[IntegrationOpenSPIM]].
 
 ## System Internals and Guide for Devs
 
