@@ -54,12 +54,33 @@ ClearVolume can easily be integrated into existing Java, C/C++, Python, or LabVI
 
      (It uses the magic Capsule plugin for Gradle for that)
 
-## Simple network demo
+## Simple demo
 
+### Accessing our demo dataset over the network 
+
+To demonstrate the remote rendering capabilities, there is a data server running on
+
+`clearvolume.mpi-cbg.de`
+  
+which you can use for a quick demonstration.
+ 
+First, start the network client (Linux or OSX):
+
+    ./build/executable/ClearVolume.exe.jar
+    
+In windows you might have to type instead:
+    
+    java -jar ClearVolume.exe.jar
+    
+You can also simply double click on the ClearVolume.exe.jar file (OSX, Linux)    
+
+Now point the Client to the url mentioned above (that should be the default):
+ 
 ![Smaller icon](ClearVolumeClient_small.png "ClearVolume Client ")
 
 
-## Simple local demo
+
+### start a demo server locally
 
 Start the demo server (Linux or OSX):
 
