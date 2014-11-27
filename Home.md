@@ -78,6 +78,9 @@ Now point the Client to the url mentioned above (that should be the default):
  
 ![Smaller icon](ClearVolumeClient_small.png "ClearVolume Client ")
 
+and you should see some nice mitotic division of *C. Elegans* cells:
+
+![Smaller icon](Screenshot_worms.png "Screenshot ")
 
 
 ### start a demo server locally
