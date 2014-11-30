@@ -46,11 +46,11 @@ ClearVolume can easily be integrated into existing Java, C/C++, Python, or LabVI
 
 2. Go to the project folder root and run (that steps needs Gradle):
 
-  Linux/OSX:
+     Linux/OSX:
 
         ./build.sh
 
-  Windows:
+     Windows:
 
         build.bat
 
