@@ -4,7 +4,7 @@
 
 
 	Left MouseGrab						rotate
-	Right Mouse Grab					translate
+	Right MouseGrab					translate
 
     [Shift] + Left Mouse		 		change gamma
     [Shift] + [Control] + Left Mouse	change transfer function scaling
