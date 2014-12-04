@@ -13,7 +13,7 @@ ClearVolume can easily be integrated into existing Java, C/C++, Python, or LabVI
 
 ## Prerequisites
 
-* Java JDK or JRE version 8 (1.8) (get it [here](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)) 
+* Java JDK or JRE - at least version 7 (1.7) but preferably 8 (1.8) (get it [here](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)) 
 * Gradle 2.1 (get it [here](http://www.gradle.org/downloads))
 * Requirements for either the CUDA or OpenCL backend
 * A graphics card with at the very minimum 500M of GPU RAM, preferably >=1G.
@@ -25,6 +25,7 @@ ClearVolume can easily be integrated into existing Java, C/C++, Python, or LabVI
 
 #### Mac OSX specific prerequisites:
  
+ * Java 7 or Java 8 installed. Please note that older version of java installed are known to cause problems. If you face difficulties starting the client try to remove older version of Java.
  * At least Mac OSX 10.9 to be able to run the ClearVolume client 
 
 #### Linux specific prerequisites:
