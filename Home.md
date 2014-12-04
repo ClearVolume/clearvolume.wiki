@@ -98,10 +98,12 @@ Now point the Client to the url mentioned above (that should be the default):
  
 ![Smaller icon](ClearVolumeClient_small.png "ClearVolume Client ")
 
-and you should see some nice mitotic division of *C. Elegans* cells:
+and you should see some nice mitotic divisions in a *C. Elegans* embryo:
 
 ![Smaller icon](Screenshot_worms.png "Screenshot ")
 
+You can adjust min, max, and gamma values with the [Keyboard/Mouse shortcuts](KeyShortcuts) if necessary).
+You can also press the key 'C' while the rendering window has focus which will bring up a control window (which can be closed by pressing 'C' again).
 
 ### start a demo server locally
 
