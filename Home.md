@@ -84,15 +84,15 @@ To demonstrate the remote rendering capabilities, there is a data server running
   
 which you can use for a quick demonstration.
  
-First, start the network client (Linux or OSX):
+First, start the network client (OSX):
 
     ./build/executable/ClearVolume.exe.jar
     
-In windows you might have to type instead:
+If the above does not work or if you are on Linux or Windows you might have to type instead:
     
     java -jar ClearVolume.exe.jar
     
-You can also simply double click on the ClearVolume.exe.jar file (OSX, Linux)    
+You can also simply double click on the ClearVolume.exe.jar file (OSX)    
 
 Now point the Client to the url mentioned above (that should be the default):
  
