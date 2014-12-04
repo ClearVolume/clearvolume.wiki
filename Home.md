@@ -16,7 +16,7 @@ ClearVolume can easily be integrated into existing Java, C/C++, Python, or LabVI
 * Java JDK or JRE version 8 (1.8) (get it [here](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)) 
 * Gradle 2.1 (get it [here](http://www.gradle.org/downloads))
 * Requirements for either the CUDA or OpenCL backend
-* A graphics card with at the very minimum 500M of GPU RAA, preferably 1G, and ideally 2G or more when visualising big stacks.
+* A graphics card with at the very minimum 500M of GPU RAA, preferably >=1G.
 
 #### Windows specific prerequisites
 
@@ -29,7 +29,7 @@ ClearVolume can easily be integrated into existing Java, C/C++, Python, or LabVI
 
 #### Linux specific prerequisites:
  
- * A recent version of Linux, tested: Ubuntu 14+ , Xubuntu 14+. Follow instructions [http://www.quantstart.com/articles/Installing-Nvidia-CUDA-on-Ubuntu-14-04-for-Linux-GPU-Computing](here) for installing CUDA.
+ * A recent version of Linux, tested: Ubuntu 14+ , Xubuntu 14+. Follow instructions [here](http://www.quantstart.com/articles/Installing-Nvidia-CUDA-on-Ubuntu-14-04-for-Linux-GPU-Computing) for installing CUDA.
  * Note: we have currently difficulties with a weird bug on Linux,
    ClearVolume works from Eclipse but not from the command line.
 
