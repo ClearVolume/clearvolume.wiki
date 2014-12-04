@@ -16,8 +16,14 @@ ClearVolume can easily be integrated into existing Java, C/C++, Python, or LabVI
 * Java JDK or JRE version 8 (1.8) (get it [here](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)) 
 * Gradle 2.1 (get it [here](http://www.gradle.org/downloads))
 * Requirements for either the CUDA or OpenCL backend
- * On windows you need VisualStudio installed (get it [here](http://www.visualstudio.com/downloads/download-visual-studio-vs#d-express-windows-desktop))
+
+#### Windows specific prerequisites
+
+ * On windows you need VisualStudio installed (get it [here](http://www.visualstudio.com/downloads/download-visual-studio-vs#d-express-windows-desktop)) to be able to use the CUDA backend and to build ClearVolume.
  If you use an 'express' version of VisualStudio, you need to copy and rename the file 'vcvarsx86_amd64.bat' located in folder 'Microsoft Visual Studio 12.0\VC\bin\x86_amd64'  to 'vcvars64.bat' that should be placed at the root of the VisualStudio folder e.g. 'C:\Program Files (x86)\Microsoft Visual Studio 12.0'. run gradle test an check for messages that suggest that that file could not be found.
+
+#### Mac OSX specific prerequisites
+ *
 
 #### CUDA backend
 
