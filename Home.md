@@ -25,7 +25,7 @@ ClearVolume can easily be integrated into existing Java, C/C++, Python, or LabVI
 
 #### Mac OSX specific prerequisites:
  
- * Java 7 or Java 8 installed. Please note that older version of java installed are known to cause problems. If you face difficulties starting the client try to remove older version of Java.
+ * Java 8 installed. Please note that older version of java installed are known to cause problems. If you face difficulties starting the client try to remove older version of Java.
  * At least Mac OSX 10.9 to be able to run the ClearVolume client 
 
 #### Linux specific prerequisites:
