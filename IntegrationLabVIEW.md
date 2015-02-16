@@ -55,7 +55,7 @@ The ClearVolume LabVIEW API simply mirrors the C/C++ API. The LabVIEW library an
 
 As indicated above, we provide a test VI (test.vi file). An image is worth thousands of words - below is a screenshot of this VI:
 
-![Smaller icon](images/ClearVolumeLabVIEWTestVI.png "Title here")
+![Smaller icon](wiki/images/ClearVolumeLabVIEWTestVI.png "Title here")
 
 As said before the LabVIEW VIs mirror the functiosn defined in the cvlib.h header file of the C/C++ bindings.
 In this example we first initialize the library by providing the path to the ClearVolume.jar file. Next, we create an in-process renderer
