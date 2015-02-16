@@ -17,4 +17,4 @@
     [Shift] + Left/Right				translate left/right
 
 
-![ClearVolume Gui Interface](ClearVolumeGuiInterface.png "Gui")
+![ClearVolume Gui Interface](images/ClearVolumeGuiInterface.png "Gui")
