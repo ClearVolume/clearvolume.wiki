@@ -156,18 +156,18 @@ It is possible to have both: in-process with ClearVolume server listening for in
 
 Different integration guides can be found here:
 
-- Java    integration guide [[IntegrationJava]]
-- C/C++   integration guide [[IntegrationCCPP]]
-- LabVIEW integration guide [[IntegrationLabVIEW]]
-- Python  integration guide [[IntegrationPython]]
+- Java    integration guide [[Integration to Java]]
+- C/C++   integration guide [[Integration to C and CPP]]
+- LabVIEW integration guide [[Integration to LabVIEW]]
+- Python  integration guide [[Integration to Python]]
 
 ## OpenSPIM and ClearVolume
 
-[OpenSPIM](http://openspim.org/) has democratized light-sheet microscopy and has made it possible for many labs around the world to build high-quality and cheap light-sheet microscopes. To support this effort we integrated ClearVolume into the OpenSPIM plugin for [μManager](http://www.micro-manager.org/). Go to this page [[UsageOpenSPIM]] for details on how you can use ClearVolume with OpenSPIM. If you are interested in how this integration was done, have a look at [[IntegrationOpenSPIM]].
+[OpenSPIM](http://openspim.org/) has democratized light-sheet microscopy and has made it possible for many labs around the world to build high-quality and cheap light-sheet microscopes. To support this effort we integrated ClearVolume into the OpenSPIM plugin for [μManager](http://www.micro-manager.org/). Go to this page [[UsageOpenSPIM]] for details on how you can use ClearVolume with OpenSPIM. If you are interested in how this integration was done, have a look at [[Integration to OpenSPIM]].
 
 ## System Internals and Guide for Devs
 
-ClearVolume is an open project and we welcome contributions, collaborations and integration with other projects. The entry-point for more advanced informations and guides is here: [[SystemInternals]]
+ClearVolume is an open project and we welcome contributions, collaborations and integration with other projects. The entry-point for more advanced informations and guides is here: [[System Interna]]
 
 ### Contribution guidelines 
 
