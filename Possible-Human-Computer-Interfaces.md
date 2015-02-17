@@ -1,4 +1,4 @@
-# OpenSPIM integration
+# Human Computer Interfaces we've built
 
 
 ## Egg3D integration
