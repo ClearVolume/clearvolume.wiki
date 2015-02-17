@@ -39,4 +39,4 @@ After you have installed MicroManager and Fiji into _the same directory_, unzip 
 
 ## Case studies
 
-See [[OpenSPIMDrosophilaTimelapse]]
+See [[OpenSPIM Drosophila Timelapse]]
