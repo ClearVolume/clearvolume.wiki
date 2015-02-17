@@ -1,1 +1,2 @@
-== Fiji/ImageJ2 and KNIME Plugins ==
+## Fiji/ImageJ2 and KNIME Plugins ##
+
