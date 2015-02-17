@@ -3,14 +3,14 @@
 
 
 
-	Left MouseGrab						rotate
-	Right MouseGrab				   		translate
+	Left Mouse drag						rotate
+	Right Mouse drag			   		translate
 
-    [Shift] + Left Mouse		 		change gamma
-    [Shift] + [Control] + Left Mouse	change transfer function scaling
+    [Shift] + Left Mouse drag		 		change gamma
+    [Shift] + [Control] + Left Mouse drag	change transfer function scaling
 
-    [B]									toggle surrounding box
-    [R]									reset modelview and gamma
+    [B]									show/hide bounding box
+    [R]									reset roatation and gamma
     
     double click on window				toggle full screen
     [Shift] + Up/Down					zoom in/out
