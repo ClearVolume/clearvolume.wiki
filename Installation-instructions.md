@@ -1,7 +1,5 @@
 # Installing *ClearVolume* 
 
-[TOC]
-
 ## Overall Prerequisites:
 
  1. Java JDK or JRE version 8 (1.8)  
