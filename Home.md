@@ -7,9 +7,6 @@ ClearVolume is a real-time live 3D visualization library designed for high-end v
 ClearVolume can easily be integrated into existing Java, C/C++, Python, or LabVIEW based microscope software. Moreover, it has a dedicated interface to MicroManager/OpenSpim/OpenSpin control software. In addition, it offers the possibility of remote viewing of volume data
 
 ----
-[TOC]
-
-----
 
 ## Prerequisites
 
