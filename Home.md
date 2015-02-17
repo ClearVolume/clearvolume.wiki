@@ -156,14 +156,14 @@ It is possible to have both: in-process with ClearVolume server listening for in
 
 Different integration guides can be found here:
 
-- Java    integration guide [[Integration to Java]]
-- C/C++   integration guide [[Integration to C and CPP]]
-- LabVIEW integration guide [[Integration to LabVIEW]]
-- Python  integration guide [[Integration to Python]]
+- Java    integration guide [[Integration in Java]]
+- C/C++   integration guide [[Integration in C and Cpp]]
+- LabVIEW integration guide [[Integration in LabVIEW]]
+- Python  integration guide [[Integration in Python]]
 
 ## OpenSPIM and ClearVolume
 
-[OpenSPIM](http://openspim.org/) has democratized light-sheet microscopy and has made it possible for many labs around the world to build high-quality and cheap light-sheet microscopes. To support this effort we integrated ClearVolume into the OpenSPIM plugin for [μManager](http://www.micro-manager.org/). Go to this page [[UsageOpenSPIM]] for details on how you can use ClearVolume with OpenSPIM. If you are interested in how this integration was done, have a look at [[Integration to OpenSPIM]].
+[OpenSPIM](http://openspim.org/) has democratized light-sheet microscopy and has made it possible for many labs around the world to build high-quality and cheap light-sheet microscopes. To support this effort we integrated ClearVolume into the OpenSPIM plugin for [μManager](http://www.micro-manager.org/). Go to this page [[OpenSPIM Manual]] for details on how you can use ClearVolume with OpenSPIM. If you are interested in how this integration was done, have a look at [[Integration in OpenSPIM]].
 
 ## System Internals and Guide for Devs
 
@@ -180,3 +180,4 @@ ClearVolume is an open project and we welcome contributions, collaborations and 
 * Loic Royer (royer -at- mpi-cbg -point- de)
 * Martin Weigert (mweigert -at- mpi-cbg -point- de)
 * Ulrik Guenther (guenther -at- mpi-cbg -point- de)
+* Florian Jug (jug -at- mpi-cbg -point- de)
