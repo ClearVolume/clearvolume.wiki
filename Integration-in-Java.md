@@ -1,5 +1,7 @@
 # Java integration
 
+This page is meant for people interested in a low-level Java integration of ClearVolume. If you are looking for [Fiji/ImageJ2](http://www.fiji.sc/ClearVolume) or [KNIME](http://tech.knime.org/book/clearvolume) integration plugins, please click on the corresponding link.
+
 ClearVolume is primarily a Java project. Therefore, integration of ClearVolume into Java based microscope control software is the most straightforward and flexible. There two main API levels: the low-level interface provides just the core volume rendering capabilities, whereas the high-level API offers a more powerfull framework that supports filtering, time-shifting, asynchronous passing, remote viewing and more.
 
 Please mote that the ClearVolume Java source code has tests and demos that are the best and most up-to-date information on how to use the library.
@@ -144,4 +146,3 @@ lClearVolumeRenderer.close();
 
 
 ```
-
