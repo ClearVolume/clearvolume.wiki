@@ -2,7 +2,7 @@
 
 ## Overall Prerequisites:
 
- 1. Java JDK or JRE version 8 (1.8)  
+ 1. Java JDK or JRE version 7 or 8 (1.7 or 1.8)  
  2. Gradle 2.1 (get it [here](http://www.gradle.org/downloads))
  3. Prerequisites for either the CUDA or OpenCL backend 
  
