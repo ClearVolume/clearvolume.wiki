@@ -1,7 +1,5 @@
 # ClearVolume & OpenSPIM usage
 
-[TOC]
-
 ## Prerequisites
 * a computer, either with Windows or OS X
 * a CUDA-enabled nVidia graphics card _OR_ an OpenCL 1.1-capable graphics card with at least 1 GB of graphics memory
