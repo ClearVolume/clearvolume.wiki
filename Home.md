@@ -158,7 +158,7 @@ It is possible to have both: in-process with ClearVolume server listening for in
 Different integration guides can be found here:
 
 - Java    integration guide [[Integration in Java]]
-- C/C++   integration guide [[Integration in C and Cpp]]
+- C/C++   integration guide [[Integration in C or Cpp]]
 - LabVIEW integration guide [[Integration in LabVIEW]]
 - Python  integration guide [[Integration in Python]]
 
