@@ -164,7 +164,7 @@ Different integration guides can be found here:
 
 ## OpenSPIM and ClearVolume
 
-[OpenSPIM](http://openspim.org/) has democratized light-sheet microscopy and has made it possible for many labs around the world to build high-quality and cheap light-sheet microscopes. To support this effort we integrated ClearVolume into the OpenSPIM plugin for [μManager](http://www.micro-manager.org/). Go to this page [[OpenSPIM Manual]] for details on how you can use ClearVolume with OpenSPIM. If you are interested in how this integration was done, have a look at [[Integration in OpenSPIM]].
+[OpenSPIM](http://openspim.org/) has democratised light-sheet microscopy and has made it possible for many labs around the world to build high-quality and cheap light-sheet microscopes. To support this effort we integrated ClearVolume into the OpenSPIM plugin for [μManager](http://www.micro-manager.org/). Go to this page [[OpenSPIM Manual]] for details on how you can use ClearVolume with OpenSPIM. If you are interested in how this integration was done, have a look at [[Integration in OpenSPIM]].
 
 ### Contribution guidelines 
 
