@@ -1,4 +1,4 @@
-[[Home]]
+[[Wiki Home|Home]]
 ## Getting started
 [[Installation instructions]]
 
