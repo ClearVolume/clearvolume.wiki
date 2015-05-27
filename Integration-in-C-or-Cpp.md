@@ -1,47 +1,37 @@
 # C/C++ integration
 
 
-Because unfortunately most hardware manufacturers only provide drivers for windows, most light-sheet microscopes are driven from windows based PC computers. 
-The C/C++ binding is therefore currently only designed to be used in Windows operating system.
+The C/C++ bindings _ClearVolume_ offers should (in theory) work on Windows, Linux and OS X. Until now, they have been tested on Windows and OS X.
 
 
 ### How to get the ClearVolume & C/C++ bindings (easy way)
 
-If you don't want to build ClearVolume and its C/C++ bindings yourself, you can use instead our ready-to-use binaries. Keep in mind that ClearVolume is actively developed and improved practically on a daily basis. So the latest features and bug fixes are unlikely to be available in the pre-built package on the [http://bitbucket.org/clearvolume/clearvolume/downloads](download page).
+If you don't want to build ClearVolume and its C/C++ bindings yourself, you can use instead our ready-to-use binaries. Keep in mind that ClearVolume is actively developed and improved practically on a daily basis. So the latest features and bug fixes are unlikely to be available in the pre-built package on the [https://github.com/ClearVolume/ClearVolume/releases](download page at GitHub).
 
-If instead you feel more ambitious, you can build the project using Gradle:
+If instead you feel more ambitious, you can build the project using Gradle and CMake:
 
 ### How to build and test the ClearVolume native library:
 
-First make sure to satisfy all requirements listed in the main project page.
-this includes installing Java 8, VisualStudio, CUDA, and Gradle.
+First make sure to satisfy all requirements listed in the main project page and in the README.md file found in `src/cpp`.
 
-* Go to the project folder root and run:
-
-     build.bat
+* Go to _ClearVolume’s_ project folder root and run `build.bat` (Windows) or `./build.sh` (Linux and OSX).
   
-  This will build both the Java and native code - the cvlib native library. The cvlib native library for windows is generated in the build folder: .build/cvlib/
-
+This will build both the Java code - the libclearvolume native library is built separately in the next step. 
 * Make sure that your JAVA_HOME environment variable points to the java folder (this should be done automatically by the Java windows installer, but check if it is correct).
-
-* Test the library by executing the test program:
-
-    ./build/cvlib/cvlib_test.exe
-    
-If everything went fine you should see a window poping up with some test volume rendered.
+* go to the directory `src/cpp` and create a new directory called `build`, then go to this directory and run `cmake ..`, followed by `make`. If you are using Windows, you can find more detailed instructions regarding Visual Studio in the README.md file at in the `src/cpp` directory.
+* create a directory `build/jars` and copy _ClearVolume’s_ JAR files from `build/libs/` into the newly created `src/cpp/build/jars` directory.
+* you can now test-drive the bindings by running either the `Example_Simple` or the `Example_ReadTIFF` program located in the `src/cpp/build` directory. On Windows, you might find them in a subdirectory there.
 
 ### Library files overview:
 
 The native library consist of the following files:
 
-1. cvlib.h -> header file for the library that lists all functions
-2. cvlib.cpp -> source code of the library,
-3. cvlib.dll -> dynamic link library for windows
-4. ClearVolume.jar -> ClearVolume Java code used by the library
-5. cvlib_test.cpp -> example executable source code
-6. cvlib_test.exe -> example executable (requires cvlib.dll and ClearVolume.jar)
+1. `include/cvlib.h` - header file for the library that lists all functions
+2. `src/cvlib.c` - source code of the library,
+3. `libclearvolume.so`, `libclearvolume.dylib` or `clearvolume.dll` (depending on your operating system) - the dynamically loadable library that contains the C/C++ bindings code
+4. `src/*.cpp` - example source code for the bindings you can build upon.
 
-Typically you only really need your own CPP code, cvlib.dll, and ClearVolume.jar.
+Typically you only really need your own C/C++ code, the library, and _ClearVolume’s_ JAR files. By default, _ClearVolume_ checks the `jars` subdirectory of the program you are currently running for the required JAR files and complains if something is missing.
 
 ### API concepts:
 
