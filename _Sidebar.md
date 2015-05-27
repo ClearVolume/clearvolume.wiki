@@ -13,7 +13,7 @@
 ## Integrations/Bindings
  [[C/C++|Integration in C or Cpp]] ·
 [[Java|Integration in Java]] ·
-[[LabVIEW|Integration in LabVIEW]]
-[[Python|Integration in Python]] · 
+[[LabVIEW|Integration in LabVIEW]] · 
+[[Python|Integration in Python]]
 
 
