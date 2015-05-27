@@ -16,5 +16,3 @@
     [Shift] + Up/Down						zoom in/out
     [Shift] + Left/Right					translate left/right
 
-
-![ClearVolume Gui Interface](wiki/images/ClearVolumeGuiInterface.png "Gui")
