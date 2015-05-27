@@ -11,6 +11,7 @@
 
     [B]										show/hide bounding box
     [R]										reset roatation and gamma
+    [I]										toggle isosurface/volume rendering
     
     double click on window					toggle full screen
     [Shift] + Up/Down						zoom in/out
