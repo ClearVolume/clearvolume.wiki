@@ -2,18 +2,21 @@
 
 
 
+| Action                       | Shortcut  |
+| :--------------------------- |:---------:|
+| Adjust Min/Max               | SHIFT + CTRL + Mouse |
+| Adjust Gamma value           | SHIFT + Mouse |
+|Rotate or translate	       | Arrow Keys |
+|Toggle rotation/translation   | SPACE     |
+|Toggle Box	               | B         |
+|Toggle rendering mode         | I         |
+|Toggle ortho/perspective      | O         |
+|Toggle multipass rendering    | M         |
+|Capture volume (in Fiji)      | C         |
+|Toggle auto-rotation          | A         |
+|Start/stop recording          | S         |
+|Toggle full screen            | double click |
+|Leave full screen             | ESC       |
+|Reset scene                   | R         |
 
-	Left Mouse drag							rotate
-	Right Mouse drag			   			translate
-
-    [Shift] + Left Mouse drag		 		change gamma
-    [Shift] + [Control] + Left Mouse drag	change transfer function scaling
-
-    [B]										show/hide bounding box
-    [R]										reset roatation and gamma
-    [I]										toggle isosurface/volume rendering
-    
-    double click on window					toggle full screen
-    [Shift] + Up/Down						zoom in/out
-    [Shift] + Left/Right					translate left/right
 
