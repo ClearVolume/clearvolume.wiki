@@ -4,7 +4,7 @@ This page is meant for people interested in a low-level Java integration of Clea
 
 ClearVolume is primarily a Java project. Therefore, integration of ClearVolume into Java based microscope control software is the most straightforward and flexible. There two main API levels: the low-level interface provides just the core volume rendering capabilities, whereas the high-level API offers a more powerfull framework that supports filtering, time-shifting, asynchronous passing, remote viewing and more.
 
-Please mote that the ClearVolume Java source code has tests and demos that are the best and most up-to-date information on how to use the library.
+Please mote that the ClearVolume Java source code has tests and demos that are the best and most up-to-date information on how to use the library. Please consider the information below as illustrative and rely on the examples and tests provided in the repository as the authoritative reference.
 
 ## Low-level interface
 
@@ -15,7 +15,7 @@ The low-level API has the simplicity of its elegance. The following code is suff
 #!java
 
 // obtain the best renderer, this usually means picking the best supported GPU programming framwork such as CUDA or OpenCL or GLSL on the most performant GPU installed.
-final ClearVolumeRendererInterface lClearVolumeRenderer = ClearVolumeRendererFactory.newBestRenderer("ClearVolumeTest",768,768,2);
+final ClearVolumeRendererInterface lClearVolumeRenderer = ClearVolumeRendererFactory.newBestRenderer("ClearVolumeTest",768,768,NativeTypeEnum.UnsignedShort,768,768,2);
 
 // Different transfer functions can be used:
 lClearVolumeRenderer.setTransferFunction(TransferFunctions.getGrayLevel());
@@ -44,9 +44,6 @@ for (int z = 0; z < lResolutionZ; z++)
 		
 // sets the current buffer to be displayed:
 lClearVolumeRenderer.setVolumeDataBuffer(ByteBuffer.wrap(lVolumeDataArray), lResolutionX, lResolutionY, lResolutionZ);
-
-// request an update to the display:
-lClearVolumeRenderer.requestDisplay();
 
 // Waits for the renderer's window to be closed:
 while (lClearVolumeRenderer.isShowing())
