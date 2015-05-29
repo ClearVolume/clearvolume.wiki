@@ -6,7 +6,7 @@ The C/C++ bindings _ClearVolume_ offers should (in theory) work on Windows, Linu
 
 ### How to get the ClearVolume & C/C++ bindings (easy way)
 
-If you don't want to build ClearVolume and its C/C++ bindings yourself, you can use instead our ready-to-use binaries. Keep in mind that ClearVolume is actively developed and improved practically on a daily basis. So the latest features and bug fixes are unlikely to be available in the pre-built package on the [https://github.com/ClearVolume/ClearVolume/releases](download page at GitHub).
+If you don't want to build ClearVolume and its C/C++ bindings yourself, you can use instead our ready-to-use binaries. Keep in mind that ClearVolume is actively developed and improved practically on a daily basis. So the latest features and bug fixes are unlikely to be available in the pre-built package found [here](http://github.com/ClearVolume/ClearVolume/releases/download/1.0.1/distribution.zip)
 
 If instead you feel more ambitious, you can build the project using Gradle and CMake:
 
@@ -16,11 +16,9 @@ First make sure to satisfy all requirements listed in the main project page and 
 
 * Go to _ClearVolume’s_ project folder root and run `build.bat` (Windows) or `./build.sh` (Linux and OSX).
   
-This will build both the Java code - the libclearvolume native library is built separately in the next step. 
-* Make sure that your JAVA_HOME environment variable points to the java folder (this should be done automatically by the Java windows installer, but check if it is correct).
-* go to the directory `src/cpp` and create a new directory called `build`, then go to this directory and run `cmake ..`, followed by `make`. If you are using Windows, you can find more detailed instructions regarding Visual Studio in the README.md file at in the `src/cpp` directory.
-* create a directory `build/jars` and copy _ClearVolume’s_ JAR files from `build/libs/` into the newly created `src/cpp/build/jars` directory.
-* you can now test-drive the bindings by running either the `Example_Simple` or the `Example_ReadTIFF` program located in the `src/cpp/build` directory. On Windows, you might find them in a subdirectory there.
+* This will populate the folder ./build/cvlib
+ 
+* you can now test-drive the bindings by running either the `Example_Simple`.
 
 ### Library files overview:
 
