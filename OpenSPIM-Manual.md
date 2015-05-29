@@ -37,6 +37,6 @@ After you have installed MicroManager and Fiji into _the same directory_, unzip 
 
 * currently, there is a memory leak in the _asynchronous output_ function - this can be circumvented by simply deselecting _asynchronous output_
 
-## Case studies
+<!---## Case studies
 
-See [[OpenSPIM Drosophila Timelapse]]
+See [[OpenSPIM Drosophila Timelapse]]-->
