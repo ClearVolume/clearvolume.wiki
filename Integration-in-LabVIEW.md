@@ -1,5 +1,6 @@
 # LabVIEW integration
 
+-----PLEASE BE PATIENT AS WE UPDATE TEH WIKI TO THE LATEST VERSION -----
 
 The C/C++ bindings provide the ideal fundation for integration with LabVIEW.
 
