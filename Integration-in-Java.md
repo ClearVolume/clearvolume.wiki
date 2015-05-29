@@ -6,6 +6,18 @@ ClearVolume is primarily a Java project. Therefore, integration of ClearVolume i
 
 Please mote that the ClearVolume Java source code has tests and demos that are the best and most up-to-date information on how to use the library. Please consider the information below as illustrative and rely on the examples and tests provided in the repository as the authoritative reference.
 
+## Gradle/Maven Artifacts:
+
+You can use your favourite dependency/build tool to get ClearVolume:
+
+    compile group: "net.clearvolume", name: "clearvolume", version: "(,1.1]"
+
+    repositories {
+        maven { url  "http://dl.bintray.com/clearvolume/ClearVolume" }
+        maven { url  "http://dl.bintray.com/rtlib/CoreMem" }
+    }
+
+
 ## Low-level interface
 
 The low-level API has the simplicity of its elegance. The following code is sufficient to create a renderer and deisplay some synthetic volumetric data: 
