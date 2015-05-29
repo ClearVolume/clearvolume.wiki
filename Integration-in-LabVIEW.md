@@ -15,7 +15,7 @@ this includes installing Java 8, VisualStudio, and Gradle.
 
 * Go to the project folder root and run:
 
-     build.bat
+     gradle distribution
   
   This will build both the Java and native code - the cvlib native library for C/C++. The cvlib native library for windows is generated in the build folder: .build/cvlib/
 
