@@ -1,7 +1,5 @@
 # LabVIEW integration
 
------PLEASE BE PATIENT AS WE UPDATE THE WIKI TO THE LATEST VERSION -----
-
 The C/C++ bindings provide the ideal fundation for integration with LabVIEW.
 
 ### How to get the ClearVolume & LabVIEW bindings (easy way)
