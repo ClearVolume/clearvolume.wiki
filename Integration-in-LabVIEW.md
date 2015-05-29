@@ -4,7 +4,7 @@ The C/C++ bindings provide the ideal fundation for integration with LabVIEW.
 
 ### How to get the ClearVolume & LabVIEW bindings (easy way)
 
-If you don't want to build ClearVolume and its LabVIEW bindings yourself, you can use instead our ready-to-use binaries. Keep in mind that ClearVolume is actively developed and improved practically on a daily basis. So the latest features and bug fixes are unlikely to be available in the pre-built package on the [https://github.com/ClearVolume/ClearVolume/releases/download/1.0.1/distribution.zip](download page).
+If you don't want to build ClearVolume and its LabVIEW bindings yourself, you can use instead our ready-to-use binaries. Keep in mind that ClearVolume is actively developed and improved practically on a daily basis. So the latest features and bug fixes are unlikely to be available in the pre-built package found [here](http://github.com/ClearVolume/ClearVolume/releases/download/1.0.1/distribution.zip)
 
 If instead you feel more ambitious, you can build the project using Gradle...
 
