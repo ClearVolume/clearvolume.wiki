@@ -1,32 +1,31 @@
 # LabVIEW integration
 
------PLEASE BE PATIENT AS WE UPDATE TEH WIKI TO THE LATEST VERSION -----
+-----PLEASE BE PATIENT AS WE UPDATE THE WIKI TO THE LATEST VERSION -----
 
 The C/C++ bindings provide the ideal fundation for integration with LabVIEW.
 
 ### How to get the ClearVolume & LabVIEW bindings (easy way)
 
-If you don't want to build ClearVolume and its LabVIEW bindings yourself, you can use instead our ready-to-use binaries. Keep in mind that ClearVolume is actively developped and improved practically on a daily basis. So the latest features and bug fixes are unlikely to be available in the pre-built package on the [http://bitbucket.org/clearvolume/clearvolume/downloads](download page).
+If you don't want to build ClearVolume and its LabVIEW bindings yourself, you can use instead our ready-to-use binaries. Keep in mind that ClearVolume is actively developed and improved practically on a daily basis. So the latest features and bug fixes are unlikely to be available in the pre-built package on the [https://github.com/ClearVolume/ClearVolume/releases/download/1.0.1/distribution.zip](download page).
 
-If instead you feel more ambitious, you can build the project using Gradle:
-
+If instead you feel more ambitious, you can build the project using Gradle...
 
 ### How to build and test the ClearVolume LabVIEW library:
 
 First make sure to satisfy all requirements listed in the main project page.
-this includes installing Java 8, VisualStudio, CUDA, and Gradle.
+this includes installing Java 8, VisualStudio, and Gradle.
 
 * Go to the project folder root and run:
 
      build.bat
   
-  This will build both the Java and native code - the cvlib native library. The cvlib native library for windows is generated in the build folder: .build/cvlib/
+  This will build both the Java and native code - the cvlib native library for C/C++. The cvlib native library for windows is generated in the build folder: .build/cvlib/
 
 * Make sure that your JAVA_HOME environment variable points to the java folder (this should be done automatically by the Java windows installer, but check if it is correct).
 
 * Test the library by executing the test program:
 
-    ./build/cvlib/cvlib_test.exe
+    ./build/cvlib/Example_Simple.exe
     
 If everything went fine you should see a window poping up with some test volume rendered.
 
@@ -40,12 +39,11 @@ If everything went fine you should see a window poping up with some test volume 
 
 The native library consist of the following files:
 
-1. lvcvlib folder -> labview library with ClearVolume VIs, and cvlib C/C++ bindings packaged together.
+1. clearvolume folder -> labview library with ClearVolume VIs, and cvlib C/C++ bindings packaged together.
 2. test.lvproj -> LabVIEW project for test VI,
 3. test.vi -> test VI,
-4. ClearVolume.jar -> ClearVolume Java code used by the library
 
-Typically you only really need your own LabVIEW project code, the lvcvlib folder, and ClearVolume.jar ClearVolume java library.
+Typically you only really need your own LabVIEW project code, the clearvolume folder.
 
 ### API concepts:
 
