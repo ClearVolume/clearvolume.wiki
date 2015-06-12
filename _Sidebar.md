@@ -3,7 +3,7 @@
 [[Installation instructions]]
 
 ## Usage
-[[Key bindings|Keyboard Shortcuts]] ·
+[[Key bindings|Keyboard Shortcuts]] · [[Video recording|Video recording]] ·
 [[Human-Computer Interfaces|Possible Human Computer Interfaces]] ·
 [[Usage with OpenSPIM|OpenSPIM Manual]]
 
