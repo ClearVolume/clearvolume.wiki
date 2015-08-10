@@ -28,7 +28,7 @@
 
 Checkout the project using Git
 
-    git clone git@bitbucket.org:clearvolume/clearvolume.git
+    git clone https://github.com/ClearVolume/ClearVolume.git
  
 or go to the [download page](https://bitbucket.org/clearvolume/clearvolume/downloads) and download the whole repository. 
 
