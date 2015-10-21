@@ -35,7 +35,7 @@ ClearVolume is a real-time live 3D visualization library designed for high-end v
 #### CUDA backend
 
  * NVidia graphics card
- * CUDA SDK 6.5 (get it [here](http://developer.nvidia.com/cuda-downloads))
+ * CUDA SDK 7.5 (get it [here](http://developer.nvidia.com/cuda-downloads))
 
 #### OpenCL backend
 
