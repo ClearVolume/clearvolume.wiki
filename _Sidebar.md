@@ -7,6 +7,8 @@
 [[Human-Computer Interfaces|Possible Human Computer Interfaces]] ·
 [[Usage with OpenSPIM|OpenSPIM Manual]]
 
+[[Known issues]]
+
 ## Plugins
 [[Fiji|Installing Fiji Plugin]] or [[KNIME|Installing KNIME Plugin]]
 
