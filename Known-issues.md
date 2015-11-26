@@ -6,4 +6,6 @@ Thanks to [@nicost](https://github.com/nicost) and [@yafshar](https://github.com
 
 ## On OS X, the ClearVolume Fiji plugin seems to hang infinitely during startup
 
-This is a known problem caused by the software [Karabiner](https://pqrs.org/osx/karabiner/), used for remapping keys on the keyboard. [A bug was already filed](https://github.com/tekezo/Karabiner/issues/522), so it'll probably fixed in the next Karabiner release. In the meantime, you can circumvent this problem by disabling AXNotifier in the AXNotifier tab of Karabiner and logging out/back in again afterwards. 
+This is a known problem caused by the software [Karabiner](https://pqrs.org/osx/karabiner/), used for remapping keys on the keyboard. The [bug was fixed in beta 10.14.20](https://github.com/tekezo/Karabiner/issues/522) - please upgrade to this or a later version if possible. 
+
+If you cannot upgrade Karabiner for some reason, you can circumvent this problem by disabling AXNotifier in the AXNotifier tab of Karabiner and logging out/back in again afterwards. 
