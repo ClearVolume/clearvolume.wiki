@@ -4,7 +4,7 @@ This page is meant for people interested in a low-level Java integration of Clea
 
 ClearVolume is primarily a Java project. Therefore, integration of ClearVolume into Java based microscope control software is the most straightforward and flexible. There two main API levels: the low-level interface provides just the core volume rendering capabilities, whereas the high-level API offers a more powerfull framework that supports filtering, time-shifting, asynchronous passing, remote viewing and more.
 
-Please mote that the ClearVolume Java source code has tests and demos that are the best and most up-to-date information on how to use the library. Please consider the information below as illustrative and rely on the examples and tests provided in the repository as the authoritative reference.
+Please note that the ClearVolume Java source code has tests and demos that are the best and most up-to-date information on how to use the library. There is a good chance that the code below does not work anymore with the latest version. Please consider the information below as illustrative and rely on the examples and tests provided in the repository as the authoritative reference. 
 
 ## Gradle/Maven Artifacts:
 
@@ -20,7 +20,7 @@ You can use your favourite dependency/build tool to get ClearVolume:
 
 ## Low-level interface
 
-The low-level API has the simplicity of its elegance. The following code is sufficient to create a renderer and deisplay some synthetic volumetric data: 
+The low-level API has the simplicity of its elegance. The following code is sufficient to create a renderer and display some synthetic volumetric data: 
 
 
 ```
